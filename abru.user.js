@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Croutee
+// @name         Crtt
 // @namespace    https://github.com/Sumarr-ID/chess-analyzer
 // @version      5.9.0
 // @description  Chess Analyzer V5.9: Stockfish 19 WASM + Human-Like Survival (50-75%) + Dynamic ELO + Opponent AI + Auto-Play Natural dengan delay adaptif clock (anti-flag) + panel "My Engine ⚙️" draggable. Extension version (GM_*).
@@ -982,7 +982,7 @@
     // 9. UI: TOMBOL "My Engine ⚙️" DRAGGABLE + PANEL
     // =========================================================================
     const THINK_NAMES = ['Deep', 'Normal', 'Fast', 'Instant'];
-    const THINK_DEPTHS = [14, 11, 7, 5];
+    const THINK_DEPTHS = [14, 11, 8, 6];
 
     let enabled = _gmGet('cc_enabled_v59', true);
     let humanMode = _gmGet('cc_human_v59', true);

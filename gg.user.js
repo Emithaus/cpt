@@ -1511,7 +1511,7 @@
      * TANPA else clamp 2000ms. Jika clock tidak terbaca → natural penuh.
      */
     function naturalDelay(lines, clockSec) {
-        let base = 1500;
+        let base = 1800;
         if (lines && lines.length >= 2) {
             const w0 = winPct(lineScore(lines[0]));
             const w1 = winPct(lineScore(lines[1]));
